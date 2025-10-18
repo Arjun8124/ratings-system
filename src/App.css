@@ -1,3 +1,65 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0074fe;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main-container {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.stars {
+  display: flex;
+  gap: 5px;
+}
+
+.stars i {
+  font-size: 30px;
+  color: gold;
+}
+
+.stars i:hover {
+  cursor: pointer;
+  color: gold;
+  opacity: 0.5;
+}
+
+.rating {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 5px;
+}
+.content h1 {
+  margin-bottom: 10px;
+}
+.content button {
+  margin-top: 10px;
+  min-width: 50%;
+  padding: 10px;
+  background-color: #0074fe;
+  color: white;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
 }
